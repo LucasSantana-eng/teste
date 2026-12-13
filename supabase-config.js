@@ -1,4 +1,4 @@
 window.SUPABASE_CONFIG = {
-  url: 'https://hditufcmdmcplfafaudw.supabase.co',
-  key: 'sb_publishable_JZCw9A9QyD-5YKfwfl5rEg_Yb37ojE4'
+  url: 'http://localhost:8080',
+  key: 'gp_local_07e731f3e2916a6b0199585f3e9bdd546f9da105c9fd9847'
 };
